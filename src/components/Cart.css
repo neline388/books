@@ -1,0 +1,328 @@
+.cartPage {
+  background: #FFFDE1;
+  color: #111;
+  user-select: none;
+  padding: 45px 38px 0 58px;
+
+}
+
+.cartPage_inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 18px 60px;
+}
+
+.cartPage_title {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 0 0 18px;
+  font-family: "lobsterregular", sans-serif;
+  font-weight: 500;
+  color: #0d4715;
+}
+
+.cartLayout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 28px;
+  align-items: start;
+}
+
+.cartTable {
+  border-top: 1px solid #ddd;
+}
+
+.cartHeaderRow {
+  display: grid;
+  grid-template-columns: 1fr 120px 160px 140px;
+  gap: 14px;
+  padding: 14px 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #555;
+  border-bottom: 1px solid #ddd;
+  font-family: "amarnaextralight", sans-serif;
+}
+
+.cartRow {
+  display: grid;
+  grid-template-columns: 1fr 120px 160px 140px;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.colPrice,
+.colQty,
+.colSub {
+  justify-self: end;
+}
+
+.itemCell {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  min-width: 0;
+}
+
+.itemImage {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  flex: 0 0 auto;
+}
+
+.itemInfo {
+  min-width: 0;
+}
+
+.itemName {
+  font-size: 16px;
+  color: #9b5a2c;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qtyControl {
+  display: inline-grid;
+  grid-template-columns: 32px 44px 32px;
+  border: 1px solid #d3d3d3;
+  height: 34px;
+  align-items: stretch;
+}
+
+.qtyBtn {
+  border: 0;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.qtyValue {
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  background: #fff;
+}
+
+.subCell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.removeX {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  color: #888;
+}
+
+.cartEmpty {
+  padding: 18px 0;
+  font-family: "causelight", sans-serif;
+}
+
+.cartSidebar {
+  position: sticky;
+  top: 18px;
+  font-family: "causemed", sans-serif;
+}
+
+.shippingBox {
+  margin-bottom: 14px;
+}
+
+.shipText {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.shipBar {
+  height: 10px;
+  background: #e7e7e7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.shipFill {
+  height: 100%;
+  background: #c58a54;
+}
+
+.summaryBox {
+  border-top: 1px solid #ddd;
+  padding-top: 16px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.summaryRow.big {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.summaryDivider {
+  height: 1px;
+  background: #ddd;
+  margin: 12px 0;
+}
+
+.or {
+  text-align: center;
+  color: #777;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+.btnPrimarycart {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  cursor: pointer;
+  background: #a35a2c;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-top: 8px;
+}
+
+.btnOutlinecart {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.payMock {
+  margin-top: 14px;
+  height: 42px;
+  border-radius: 6px;
+  background: #000;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+
+
+@media (max-width: 980px) {
+  .cartLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .cartSidebar {
+    position: static;
+    top: auto;
+  }
+
+  .cartHeaderRow,
+  .cartRow {
+    grid-template-columns: 1fr 90px 150px 120px;
+  }
+
+  .addedGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .cartPage_inner {
+    padding: 18px 14px 44px;
+  }
+
+  .cartHeaderRow {
+    display: none;
+  }
+
+  .cartTable {
+    border-top: 0;
+  }
+
+  .cartRow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px 0;
+  }
+
+  .itemImage {
+    width: 88px;
+    height: 88px;
+  }
+
+  .itemName {
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .colPrice,
+  .colQty,
+  .colSub {
+    justify-self: stretch;
+  }
+
+  .colPrice::before,
+  .colQty::before,
+  .colSub::before {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #666;
+    margin-bottom: 6px;
+    font-family: "amarnaextralight", sans-serif;
+  }
+
+  .colPrice::before { content: "PRICE"; }
+  .colQty::before { content: "QUANTITY"; }
+  .colSub::before { content: "SUBTOTAL"; }
+
+  .qtyControl {
+    width: 100%;
+    grid-template-columns: 44px 1fr 44px;
+    height: 40px;
+  }
+
+  .qtyBtn {
+    font-size: 20px;
+  }
+
+  .subCell {
+    justify-content: space-between;
+  }
+
+  .removeX {
+    font-size: 22px;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .itemCell {
+    gap: 12px;
+  }
+
+  .itemImage {
+    width: 74px;
+    height: 74px;
+  }
+
+  .summaryRow.big {
+    font-size: 16px;
+  }
+}

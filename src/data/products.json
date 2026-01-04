@@ -1,0 +1,99 @@
+[
+    {
+      "id": "book-1",
+      "name": "The little frog's guide to self care",
+      "author": "Maybell Eequay",
+      "genre": "Self-help",
+      "price": 12,
+      "image": "/images/the-little-guide-to-selfcare.jpg"
+    },
+    {
+      "id": "book-2",
+      "name": "The house at the edge of magic",
+      "author": "Amy Sparkes",
+      "genre": "Fantasy",
+      "price": 18,
+      "image": "/images/the-house-at-the-edge.jpg"
+    },
+    {
+      "id": "book-3",
+      "name": "I want to die but i want to eat tteokbokki",
+      "author": "Baek Sehee",
+      "genre": "Memoir",
+      "price": 22,
+      "image": "/images/i-want-to-die.jpg"
+    },
+    {
+      "id": "book-4",
+      "name": "The little frog's guide to self care",
+      "author": "Maybell Eequay",
+      "genre": "Self-help",
+      "price": 12,
+      "image": "/images/the-little-guide-to-selfcare.jpg"
+    },
+    {
+      "id": "book-5",
+      "name": "The house at the edge of magic",
+      "author": "Amy Sparkes",
+      "genre": "Fantasy",
+      "price": 18,
+      "image": "/images/the-house-at-the-edge.jpg"
+    },
+    {
+      "id": "book-6",
+      "name": "I want to die but i want to eat tteokbokki",
+      "author": "Baek Sehee",
+      "genre": "Memoir",
+      "price": 22,
+      "image": "/images/i-want-to-die.jpg"
+    },
+    {
+      "id": "book-7",
+      "name": "The little frog's guide to self care",
+      "author": "Maybell Eequay",
+      "genre": "Self-help",
+      "price": 12,
+      "image": "/images/the-little-guide-to-selfcare.jpg"
+    },
+    {
+      "id": "book-8",
+      "name": "The house at the edge of magic",
+      "author": "Amy Sparkes",
+      "genre": "Fantasy",
+      "price": 18,
+      "image": "/images/the-house-at-the-edge.jpg"
+    },
+    {
+      "id": "book-9",
+      "name": "I want to die but i want to eat tteokbokki",
+      "author": "Baek Sehee",
+      "genre": "Memoir",
+      "price": 22,
+      "image": "/images/i-want-to-die.jpg"
+    },
+    {
+      "id": "book-10",
+      "name": "The little frog's guide to self care",
+      "author": "Maybell Eequay",
+      "genre": "Self-help",
+      "price": 12,
+      "image": "/images/the-little-guide-to-selfcare.jpg"
+    },
+    {
+      "id": "book-11",
+      "name": "The house at the edge of magic",
+      "author": "Amy Sparkes",
+      "genre": "Fantasy",
+      "price": 18,
+      "image": "/images/the-house-at-the-edge.jpg"
+    },
+    {
+      "id": "book-12",
+      "name": "I want to die but i want to eat tteokbokki",
+      "author": "Baek Sehee",
+      "genre": "Memoir",
+      "price": 22,
+      "image": "/images/i-want-to-die.jpg"
+    }
+  ]
+  

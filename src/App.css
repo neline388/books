@@ -1,0 +1,53 @@
+@font-face {
+    font-family: "lobsterregular";
+    src: url("./assets/fonts/Lobster-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "causemed";
+    src: url("./assets/fonts/Cause-Medium.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "causelight";
+    src: url("./assets/fonts/Cause-Light.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Tagesschrift";
+    src: url("./assets/fonts/Tagesschrift-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "amarnabold";
+    src: url("./assets/fonts/Amarna-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  
+  @font-face {
+    font-family: "amarnaextralight";
+    src: url("./assets/fonts/Amarna-ExtraLight.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+  }
+
+  .appShell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .appMain {
+    flex: 1;
+  }
+  

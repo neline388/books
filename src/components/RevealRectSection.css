@@ -1,0 +1,61 @@
+.reveal {
+    position: relative;
+    width: 100%;
+    background: #fffde1;
+    overflow: clip; 
+    height: clamp(160vh, 210vh, 240vh);
+  }
+  
+  .reveal_sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .reveal_svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  
+  .reveal_overlay {
+    pointer-events: none;
+  }
+  
+  @media (max-width: 1024px) {
+    .reveal {
+      height: clamp(140vh, 190vh, 220vh);
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .reveal {
+      height: clamp(120vh, 155vh, 190vh);
+    }
+  
+    .reveal_sticky {
+      overflow: clip;
+    }
+  
+    .reveal_overlay {
+      opacity: 0.85;
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      height: auto;
+    }
+    .reveal_sticky {
+      position: relative;
+      height: auto;
+      min-height: 60vh;
+    }
+    .reveal_svg {
+      position: relative;
+      height: 60vh;
+    }
+  }
